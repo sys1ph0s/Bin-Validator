@@ -1,4 +1,4 @@
-# BIN Validator CLI
+# BIN Validator
 
 A fast, reliable Python command-line utility designed to filter large datasets of credit card numbers against a verified list of Bank Identification Numbers (BINs).
 
